@@ -3,6 +3,7 @@
 To implement and design synthesis and simulation for uart using cadence - genus and innovus.
 
 
+
 ## TOOLS REQUIRED:
 
 Functional Simulation: Incisive Simulator (ncvlog, ncelab, ncsim) Synthesis: Genus Floorplanning: Innovus
